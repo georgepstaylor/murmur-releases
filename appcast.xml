@@ -3,14 +3,15 @@
   <channel>
     <title>Murmur</title>
     <item>
-      <title>Murmur 0.1.0</title>
-      <pubDate>Fri, 27 Nov 2026 13:49:32 +0000</pubDate>
-      <sparkle:version>116</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <title>Murmur 0.1.1</title>
+      <pubDate>Fri, 27 Nov 2026 14:23:35 +0000</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<h3>What's new in Murmur 0.1.0</h3><ul><li>First release.</li></ul>]]></description>
-      <enclosure url="https://github.com/georgepstaylor/murmur-releases/releases/download/v0.1.0/Murmur.zip" type="application/octet-stream" sparkle:edSignature="CwhiLWjPvItrIUPCsdPDfZGvo3sgZllhmvuZZsX+NHLzDQ/5p33QHiScbXTDdu/ddcmKrM0DTN6xu5qtAJzaDg==" length="79120241"/>
+      <description><![CDATA[<h3>What's new in Murmur 0.1.1</h3><ul><li>feat(mac): change a dictation's tone after it has landed</li>
+<li>fix(mac): require macOS 26.5, which the engine is built for</li></ul>]]></description>
+      <enclosure url="https://github.com/georgepstaylor/murmur-releases/releases/download/v0.1.1/Murmur.zip" type="application/octet-stream" sparkle:edSignature="dvo4RxK1/Z7zMkR4FDBm/X1w5JnjS6fJ9iUQ22XJ/YPZf1ay4Nq1VQwCDnq1mHliQAWeE3/XUmCU63j2az+7Ag==" length="79138544"/>
     </item>
   </channel>
 </rss>
