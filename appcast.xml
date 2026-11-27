@@ -3,14 +3,14 @@
   <channel>
     <title>Murmur</title>
     <item>
-      <title>Murmur 0.1.2</title>
-      <pubDate>Fri, 27 Nov 2026 14:32:45 +0000</pubDate>
-      <sparkle:version>119</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>Murmur 0.1.3</title>
+      <pubDate>Fri, 27 Nov 2026 14:39:50 +0000</pubDate>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<h3>What's new in Murmur 0.1.2</h3><ul><li>feat(mac): a setup window instead of two bare system prompts</li></ul>]]></description>
-      <enclosure url="https://github.com/georgepstaylor/murmur-releases/releases/download/v0.1.2/Murmur.zip" type="application/octet-stream" sparkle:edSignature="IzLcWgzX4Q3Z+Vkz5qbD67/yRPVjV4TSK0waYxS2sc9YYDodhWGYZLEoD6k2XC/APq5kk9Yk+pvJoO/JqVLuAQ==" length="79168076"/>
+      <description><![CDATA[<h3>What's new in Murmur 0.1.3</h3><ul><li>fix(mac): give the Mac app its icon</li></ul>]]></description>
+      <enclosure url="https://github.com/georgepstaylor/murmur-releases/releases/download/v0.1.3/Murmur.zip" type="application/octet-stream" sparkle:edSignature="iIPGz3CVzStW0pFdBmUVWpHItLSLXVMGzlb4uw52IfhPwtj06+DbvLzWSRo0iARI84YC39nLgtjRuyOSuxaGDQ==" length="79833603"/>
     </item>
   </channel>
 </rss>
