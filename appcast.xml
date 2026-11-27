@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Murmur</title>
+    <item>
+      <title>Murmur 0.1.0</title>
+      <pubDate>Fri, 27 Nov 2026 13:49:32 +0000</pubDate>
+      <sparkle:version>116</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<h3>What's new in Murmur 0.1.0</h3><ul><li>First release.</li></ul>]]></description>
+      <enclosure url="https://github.com/georgepstaylor/murmur-releases/releases/download/v0.1.0/Murmur.zip" type="application/octet-stream" sparkle:edSignature="CwhiLWjPvItrIUPCsdPDfZGvo3sgZllhmvuZZsX+NHLzDQ/5p33QHiScbXTDdu/ddcmKrM0DTN6xu5qtAJzaDg==" length="79120241"/>
+    </item>
+  </channel>
+</rss>
