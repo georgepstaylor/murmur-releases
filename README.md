@@ -2,7 +2,7 @@
 
 Signed and notarized builds of Murmur for Mac: hold a key, speak, and the words are typed into whatever app you're in. Transcription runs on your Mac; audio never leaves it.
 
-Needs macOS 26 on Apple silicon.
+Needs macOS 26.5 or later on Apple silicon.
 
 Download `Murmur.zip` from the [latest release](https://github.com/georgepstaylor/murmur-releases/releases/latest), unzip it, and move Murmur to Applications. Or, in Terminal:
 

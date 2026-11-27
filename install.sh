@@ -13,6 +13,11 @@ if [[ "$(uname -m)" != "arm64" ]]; then
   echo "Murmur needs a Mac with Apple silicon." >&2
   exit 1
 fi
+# The speech engine is built against macOS 26.5.
+if ! printf '26.5\n%s\n' "$(sw_vers -productVersion)" | sort -V -C; then
+  echo "Murmur needs macOS 26.5 or later (this Mac has $(sw_vers -productVersion))." >&2
+  exit 1
+fi
 
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
